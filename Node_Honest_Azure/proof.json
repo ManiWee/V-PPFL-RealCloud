@@ -1,0 +1,27 @@
+{
+  "scheme": "g16",
+  "curve": "bn128",
+  "proof": {
+    "a": [
+      "0x2f9b34c5b50683698d16e2d4deec722e2e2e0ecb26dda375df50c9f0b85256a8",
+      "0x0f4408563325af9b07eb30d8c3f5bdb8bae0dfe76e7d6752650a34491abf9801"
+    ],
+    "b": [
+      [
+        "0x25ef122b06b263cb1d24dedd527f6004e46289e9f7f64f3a52b220011ee1c9e5",
+        "0x0e187e7591b9ed72b3e14bd7d12931370bb8cd7faeae9891457ebe9890b3e8e7"
+      ],
+      [
+        "0x1bd3df55aa2b622208b12b85bf7a4da8625158b8ba2651520e884f52fc9ef102",
+        "0x0f974bc6327d8dd961853d06fdeb5e59063730bf01d27a1ae66b150030efdae9"
+      ]
+    ],
+    "c": [
+      "0x0fce7c93f90acbcdd81e31a6cf6c8c3ce6a8b047a323cced62571eb3e2b789a8",
+      "0x0c71cae93637a0aa00068e1bd211845c081c66636f29cd8ab50aeee65fbd6ff6"
+    ]
+  },
+  "inputs": [
+    "0x0000000000000000000000000000000000000000000000000000000000000019"
+  ]
+}

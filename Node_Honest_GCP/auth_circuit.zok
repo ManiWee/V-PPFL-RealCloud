@@ -1,0 +1,9 @@
+// A simple zk-SNARK circuit for Federated Learning Node Authorization
+// The node must prove it knows a 'secret_key' that mathematically 
+// equals the square root of the 'public_credential'.
+
+def main(private field secret_key, field public_credential) {
+    // The core rule: secret_key squared must equal the public_credential
+    assert(secret_key * secret_key == public_credential);
+    return;
+}

@@ -1,0 +1,10 @@
+# Ignore private keys
+*.pem
+*.key
+!verification.key  # Allow the public verification key
+!proving.key       # Allow the proving key if you want reviewers to test it
+
+# Ignore large model files and cached data
+*.pkl
+__pycache__/
+.DS_Store
